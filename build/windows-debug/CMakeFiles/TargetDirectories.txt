@@ -1,0 +1,7 @@
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/CMakeFiles/copy_sdl2_dll.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/CMakeFiles/the_imgui.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/CMakeFiles/the_stb.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/CMakeFiles/ALL_BUILD.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/CMakeFiles/ZERO_CHECK.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-build/CMakeFiles/ALL_BUILD.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/CMakeFiles/cs200_fun.dir

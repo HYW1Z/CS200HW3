@@ -1,0 +1,14 @@
+# Target labels
+ glew-populate
+# Source files and their labels
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/glew-populate
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/8e9fcc11ce405058391f873d27670340/glew-populate.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/f6ace6a9bc1f307794187d844faaddfd/glew-populate-complete.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-build.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-configure.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-download.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-install.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-mkdir.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-patch.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-test.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/26759a9779b210f7082401d5f837ef9b/glew-populate-update.rule

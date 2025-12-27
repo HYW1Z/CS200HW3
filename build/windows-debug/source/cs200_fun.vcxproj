@@ -1,0 +1,478 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project DefaultTargets="Build" ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <PreferredToolArchitecture>x64</PreferredToolArchitecture>
+  </PropertyGroup>
+  <ItemGroup Label="ProjectConfigurations">
+    <ProjectConfiguration Include="Debug|x64">
+      <Configuration>Debug</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="Release|x64">
+      <Configuration>Release</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="MinSizeRel|x64">
+      <Configuration>MinSizeRel</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+    <ProjectConfiguration Include="RelWithDebInfo|x64">
+      <Configuration>RelWithDebInfo</Configuration>
+      <Platform>x64</Platform>
+    </ProjectConfiguration>
+  </ItemGroup>
+  <PropertyGroup Label="Globals">
+    <ProjectGuid>{3FB5CA37-FD6B-3248-9E5A-258D052AC3B8}</ProjectGuid>
+    <Keyword>Win32Proj</Keyword>
+    <WindowsTargetPlatformVersion>10.0.22621.0</WindowsTargetPlatformVersion>
+    <Platform>x64</Platform>
+    <ProjectName>cs200_fun</ProjectName>
+    <VCProjectUpgraderObjectName>NoUpgrade</VCProjectUpgraderObjectName>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.Default.props" />
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <PropertyGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'" Label="Configuration">
+    <ConfigurationType>Application</ConfigurationType>
+    <CharacterSet>MultiByte</CharacterSet>
+    <PlatformToolset>v143</PlatformToolset>
+  </PropertyGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.props" />
+  <ImportGroup Label="ExtensionSettings">
+  </ImportGroup>
+  <ImportGroup Label="PropertySheets">
+    <Import Project="$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props" Condition="exists('$(UserRootDir)\Microsoft.Cpp.$(Platform).user.props')" Label="LocalAppDataPlatform" />
+  </ImportGroup>
+  <PropertyGroup Label="UserMacros" />
+  <PropertyGroup>
+    <_ProjectFileVersion>10.0.20506.1</_ProjectFileVersion>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">cs200_fun.dir\Debug\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">cs200_fun</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='Release|x64'">cs200_fun.dir\Release\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='Release|x64'">cs200_fun</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='Release|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='Release|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">cs200_fun.dir\MinSizeRel\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">cs200_fun</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">true</GenerateManifest>
+    <OutDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\</OutDir>
+    <IntDir Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">cs200_fun.dir\RelWithDebInfo\</IntDir>
+    <TargetName Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">cs200_fun</TargetName>
+    <TargetExt Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">.exe</TargetExt>
+    <LinkIncremental Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</LinkIncremental>
+    <GenerateManifest Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">true</GenerateManifest>
+  </PropertyGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src/backends" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-src" /w14242 /w14254 /w14263 /w14265 /w14287 /w14296 /w14311 /w14545 /w14546 /w14547 /w14549 /w14555 /w14619 /w14640 /w14826 /w14905 /w14906 /w14928</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>EnableFastChecks</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4201</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>Disabled</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>Disabled</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDebugDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4289</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR="Debug"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ProgramDataBaseFileName>C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\cs200_fun.dir\Debug\</ProgramDataBaseFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_DEBUG;_WINDOWS;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR=\"Debug\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;glew32s.lib;..\Debug\the_imgui.lib;SDL2.lib;..\Debug\the_stb.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64/$(Configuration);C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/Debug/cs200_fun.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/cs200_fun.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='Release|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src/backends" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-src" /w14242 /w14254 /w14263 /w14265 /w14287 /w14296 /w14311 /w14545 /w14546 /w14547 /w14549 /w14555 /w14619 /w14640 /w14826 /w14905 /w14906 /w14928</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ConformanceMode>true</ConformanceMode>
+      <DisableSpecificWarnings>4201</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>AnySuitable</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4289</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR="Release"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ProgramDataBaseFileName>C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\cs200_fun.dir\Release\</ProgramDataBaseFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR=\"Release\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;glew32s.lib;..\Release\the_imgui.lib;SDL2.lib;..\Release\the_stb.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64/$(Configuration);C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/Release/cs200_fun.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/cs200_fun.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src/backends" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-src" /w14242 /w14254 /w14263 /w14265 /w14287 /w14296 /w14311 /w14545 /w14546 /w14547 /w14549 /w14555 /w14619 /w14640 /w14826 /w14905 /w14906 /w14928</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ConformanceMode>true</ConformanceMode>
+      <DisableSpecificWarnings>4201</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MinSpace</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4289</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR="MinSizeRel"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <DebugInformationFormat>
+      </DebugInformationFormat>
+      <ProgramDataBaseFileName>C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\cs200_fun.dir\MinSizeRel\</ProgramDataBaseFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR=\"MinSizeRel\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;glew32s.lib;..\MinSizeRel\the_imgui.lib;SDL2.lib;..\MinSizeRel\the_stb.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64/$(Configuration);C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <GenerateDebugInformation>false</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/MinSizeRel/cs200_fun.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/cs200_fun.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemDefinitionGroup Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">
+    <ClCompile>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-src/backends" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-src/include" /external:I "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-src" /w14242 /w14254 /w14263 /w14265 /w14287 /w14296 /w14311 /w14545 /w14546 /w14547 /w14549 /w14555 /w14619 /w14640 /w14826 /w14905 /w14906 /w14928</AdditionalOptions>
+      <AssemblerListingLocation>$(IntDir)</AssemblerListingLocation>
+      <BasicRuntimeChecks>Default</BasicRuntimeChecks>
+      <BufferSecurityCheck></BufferSecurityCheck>
+      <CallingConvention></CallingConvention>
+      <ConformanceMode>true</ConformanceMode>
+      <DebugInformationFormat>ProgramDatabase</DebugInformationFormat>
+      <DisableSpecificWarnings>4201</DisableSpecificWarnings>
+      <ExceptionHandling>Sync</ExceptionHandling>
+      <ExternalWarningLevel>TurnOffAllWarnings</ExternalWarningLevel>
+      <FloatingPointModel></FloatingPointModel>
+      <ForceConformanceInForLoopScope></ForceConformanceInForLoopScope>
+      <InlineFunctionExpansion>OnlyExplicitInline</InlineFunctionExpansion>
+      <LanguageStandard>stdcpp20</LanguageStandard>
+      <MinimalRebuild></MinimalRebuild>
+      <Optimization>MaxSpeed</Optimization>
+      <PrecompiledHeader>NotUsing</PrecompiledHeader>
+      <RemoveUnreferencedCodeData></RemoveUnreferencedCodeData>
+      <RuntimeLibrary>MultiThreadedDLL</RuntimeLibrary>
+      <SupportJustMyCode></SupportJustMyCode>
+      <TreatSpecificWarningsAsErrors>4289</TreatSpecificWarningsAsErrors>
+      <TreatWChar_tAsBuiltInType></TreatWChar_tAsBuiltInType>
+      <TreatWarningAsError>true</TreatWarningAsError>
+      <UseFullPaths>false</UseFullPaths>
+      <WarningLevel>Level4</WarningLevel>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR="RelWithDebInfo"</PreprocessorDefinitions>
+      <ObjectFileName>$(IntDir)</ObjectFileName>
+      <ProgramDataBaseFileName>C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\cs200_fun.dir\RelWithDebInfo\</ProgramDataBaseFileName>
+      <ScanSourceForModuleDependencies>false</ScanSourceForModuleDependencies>
+    </ClCompile>
+    <ResourceCompile>
+      <PreprocessorDefinitions>%(PreprocessorDefinitions);WIN32;_WINDOWS;NDEBUG;DEVELOPER_VERSION;GLEW_STATIC;SDL_MAIN_HANDLED;CMAKE_INTDIR=\"RelWithDebInfo\"</PreprocessorDefinitions>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+    </ResourceCompile>
+    <Midl>
+      <AdditionalIncludeDirectories>C:\Users\king 2024\Desktop\HW3\HW3\source\.;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\sdl2-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-src\include;C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src;%(AdditionalIncludeDirectories)</AdditionalIncludeDirectories>
+      <OutputDirectory>$(ProjectDir)/$(IntDir)</OutputDirectory>
+      <HeaderFileName>%(Filename).h</HeaderFileName>
+      <TypeLibraryName>%(Filename).tlb</TypeLibraryName>
+      <InterfaceIdentifierFileName>%(Filename)_i.c</InterfaceIdentifierFileName>
+      <ProxyFileName>%(Filename)_p.c</ProxyFileName>
+    </Midl>
+    <Link>
+      <AdditionalDependencies>opengl32.lib;glu32.lib;glew32s.lib;..\RelWithDebInfo\the_imgui.lib;SDL2.lib;..\RelWithDebInfo\the_stb.lib;kernel32.lib;user32.lib;gdi32.lib;winspool.lib;shell32.lib;ole32.lib;oleaut32.lib;uuid.lib;comdlg32.lib;advapi32.lib</AdditionalDependencies>
+      <AdditionalLibraryDirectories>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-src/lib/Release/x64/$(Configuration);C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64;C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-src/lib/x64/$(Configuration);%(AdditionalLibraryDirectories)</AdditionalLibraryDirectories>
+      <AdditionalOptions>%(AdditionalOptions) /machine:x64</AdditionalOptions>
+      <DataExecutionPrevention></DataExecutionPrevention>
+      <EntryPointSymbol>mainCRTStartup</EntryPointSymbol>
+      <GenerateDebugInformation>true</GenerateDebugInformation>
+      <IgnoreSpecificDefaultLibraries>%(IgnoreSpecificDefaultLibraries)</IgnoreSpecificDefaultLibraries>
+      <ImageHasSafeExceptionHandlers></ImageHasSafeExceptionHandlers>
+      <ImportLibrary>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/RelWithDebInfo/cs200_fun.lib</ImportLibrary>
+      <LinkErrorReporting></LinkErrorReporting>
+      <ProgramDataBaseFile>C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/cs200_fun.pdb</ProgramDataBaseFile>
+      <RandomizedBaseAddress></RandomizedBaseAddress>
+      <SubSystem>Console</SubSystem>
+    </Link>
+    <ProjectReference>
+      <LinkLibraryDependencies>false</LinkLibraryDependencies>
+    </ProjectReference>
+  </ItemDefinitionGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CMakeLists.txt">
+      <UseUtf8Encoding>Always</UseUtf8Encoding>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">Building Custom Rule C:/Users/king 2024/Desktop/HW3/HW3/source/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Debug|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='Release|x64'">Building Custom Rule C:/Users/king 2024/Desktop/HW3/HW3/source/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='Release|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='Release|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='Release|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">Building Custom Rule C:/Users/king 2024/Desktop/HW3/HW3/source/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='MinSizeRel|x64'">false</LinkObjects>
+      <Message Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">Building Custom Rule C:/Users/king 2024/Desktop/HW3/HW3/source/CMakeLists.txt</Message>
+      <Command Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal &amp; call :cmErrorLevel %errorlevel% &amp; goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd</Command>
+      <AdditionalInputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">%(AdditionalInputs)</AdditionalInputs>
+      <Outputs Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\CMakeFiles\generate.stamp</Outputs>
+      <LinkObjects Condition="'$(Configuration)|$(Platform)'=='RelWithDebInfo|x64'">false</LinkObjects>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\ImGuiHelper.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\ImGuiHelper.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\NDC.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\Renderer2DUtils.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\Renderer2DUtils.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\RenderingAPI.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\RenderingAPI.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\RGBA.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoBufferTypes.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoBufferTypes.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoMyModel.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoMyModel.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Engine.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Engine.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Error.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\FPS.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\GameState.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\GameStateManager.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\GameStateManager.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Input.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Input.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Logger.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Logger.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Matrix.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Matrix.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Path.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Path.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Random.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Random.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Timer.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Vec2.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Vec2.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Window.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Window.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Buffer.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Buffer.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Environment.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GL.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GL.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GLConstants.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GLTypes.hpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Handle.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Shader.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Shader.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\VertexArray.cpp" />
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\VertexArray.hpp" />
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\main.cpp" />
+    <ResourceCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\app.rc" />
+  </ItemGroup>
+  <ItemGroup />
+  <ItemGroup>
+    <ProjectReference Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\ZERO_CHECK.vcxproj">
+      <Project>{60F2184C-6CD8-3E55-8D33-06B4F64D51CB}</Project>
+      <Name>ZERO_CHECK</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\copy_sdl2_dll.vcxproj">
+      <Project>{F782BFF6-8C6F-35FC-991A-10BF00B1D388}</Project>
+      <Name>copy_sdl2_dll</Name>
+      <ReferenceOutputAssembly>false</ReferenceOutputAssembly>
+      <CopyToOutputDirectory>Never</CopyToOutputDirectory>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\the_imgui.vcxproj">
+      <Project>{5BBB961C-750E-3CAA-9DF1-B2E9D274B4A4}</Project>
+      <Name>the_imgui</Name>
+    </ProjectReference>
+    <ProjectReference Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\the_stb.vcxproj">
+      <Project>{DFAC1CDB-ACBD-3DEF-9ABB-5E661274D855}</Project>
+      <Name>the_stb</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
+  <ImportGroup Label="ExtensionTargets">
+  </ImportGroup>
+</Project>

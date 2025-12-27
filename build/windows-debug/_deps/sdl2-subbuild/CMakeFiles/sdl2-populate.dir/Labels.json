@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/sdl2-populate"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/a2c0677663e9753d837fe4a8ad417b1a/sdl2-populate.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/6bbe38937d4aa3129fe34401ff1863fa/sdl2-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"sdl2-populate"
+		],
+		"name" : "sdl2-populate"
+	}
+}

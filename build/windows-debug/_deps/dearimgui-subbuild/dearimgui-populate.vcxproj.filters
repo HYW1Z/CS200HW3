@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-mkdir.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-download.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-update.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-patch.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-configure.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-build.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-install.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\ee876cc583c9e0c87ed5402fd68d79c3\dearimgui-populate-test.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\16de44aa708d10622b2b7bbbdb2d34a7\dearimgui-populate-complete.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\2eaa3bc799f03615584595aad332820c\dearimgui-populate.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-subbuild\CMakeFiles\dearimgui-populate" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{35AB1162-8A9A-3419-8CAE-EF90F25E274F}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

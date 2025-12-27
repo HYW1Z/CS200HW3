@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-subbuild\CMakeFiles\4c77d2c88c34d55ca21264d43bb2426f\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{8E42B2D5-A9E4-36E1-8B21-915339EA6472}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

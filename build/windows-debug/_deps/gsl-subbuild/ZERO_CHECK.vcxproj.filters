@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\gsl-subbuild\CMakeFiles\4172f17fa080f3b9d792ad9b8d569938\generate.stamp.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{1682A1E6-B66A-3969-891F-544C0588A25B}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,10 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/cmake_install.cmake",
+		"C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-build/cmake_install.cmake",
+		"C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-build/include/cmake_install.cmake",
+		"C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/source/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

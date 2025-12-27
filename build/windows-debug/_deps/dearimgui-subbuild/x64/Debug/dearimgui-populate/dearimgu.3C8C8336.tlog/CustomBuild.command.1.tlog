@@ -1,0 +1,150 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/tmp/dearimgui-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/tmp/dearimgui-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-UPDATE.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/tmp/dearimgui-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-CONFIGURE.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-BUILD.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-INSTALL.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\EE876CC583C9E0C87ED5402FD68D79C3\DEARIMGUI-POPULATE-TEST.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\16DE44AA708D10622B2B7BBBDB2D34A7\DEARIMGUI-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/Debug/dearimgui-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate-prefix/src/dearimgui-populate-stamp/Debug/dearimgui-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\2EAA3BC799F03615584595AAD332820C\DEARIMGUI-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

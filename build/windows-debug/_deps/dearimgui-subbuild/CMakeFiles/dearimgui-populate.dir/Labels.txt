@@ -1,0 +1,14 @@
+# Target labels
+ dearimgui-populate
+# Source files and their labels
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/dearimgui-populate
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/2eaa3bc799f03615584595aad332820c/dearimgui-populate.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/16de44aa708d10622b2b7bbbdb2d34a7/dearimgui-populate-complete.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-build.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-configure.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-download.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-install.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-mkdir.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-patch.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-test.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-update.rule

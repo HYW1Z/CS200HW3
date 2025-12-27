@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/dearimgui-populate"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/2eaa3bc799f03615584595aad332820c/dearimgui-populate.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/16de44aa708d10622b2b7bbbdb2d34a7/dearimgui-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ee876cc583c9e0c87ed5402fd68d79c3/dearimgui-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"dearimgui-populate"
+		],
+		"name" : "dearimgui-populate"
+	}
+}

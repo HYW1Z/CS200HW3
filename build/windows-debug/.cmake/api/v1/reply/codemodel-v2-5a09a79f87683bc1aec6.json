@@ -1,0 +1,1088 @@
+{
+	"configurations" : 
+	[
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "GSL::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-GSL-Debug-b1e0a2b77658692e3ff0.json",
+					"name" : "GSL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-Debug-d6b34f75f2d410bc8e69.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GL::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GL-Debug-34ab03a19a871c5d0e91.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GLU-Debug-7135998fddd68714354f.json",
+					"name" : "OpenGL::GLU",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dependencies-Debug-23a58f27778f9a4e1102.json",
+					"name" : "dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "project_options::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-project_options-Debug-92083f70fad1c2249e86.json",
+					"name" : "project_options",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_glew::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_glew-Debug-0e2df01c3446c5e3f3fe.json",
+					"name" : "the_glew",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_gsl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_gsl-Debug-b91fa7d63bf4b96102fb.json",
+					"name" : "the_gsl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_opengl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_opengl-Debug-98cb26e0530f9432c72c.json",
+					"name" : "the_opengl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_sdl2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_sdl2-Debug-729f2808dea972155185.json",
+					"name" : "the_sdl2",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"jsonFile" : "directory-.-Debug-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "_deps/gsl-build",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-_deps.gsl-build-Debug-187abf88f7b996c96050.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "_deps/gsl-build/include",
+					"jsonFile" : "directory-_deps.gsl-build.include-Debug-65bb4891d4b5c451e5cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src/include"
+				},
+				{
+					"build" : "source",
+					"jsonFile" : "directory-source-Debug-12409abf1566b5c5a8d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "source",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						3
+					],
+					"name" : "cs200_HW1",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2
+					],
+					"name" : "GSL",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Debug-371e156d711fbd2cb60e.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-ALL_BUILD-Debug-3b6328dd26e92405799a.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Debug-d8916891be41813b1970.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "copy_sdl2_dll::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-copy_sdl2_dll-Debug-68537b1012debe2b5609.json",
+					"name" : "copy_sdl2_dll",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "cs200_fun::@411ffd8adc737496fe19",
+					"jsonFile" : "target-cs200_fun-Debug-eacb7f6f67061a1f96aa.json",
+					"name" : "cs200_fun",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_imgui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_imgui-Debug-e47058d59c45cc9a55b0.json",
+					"name" : "the_imgui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_stb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_stb-Debug-a04706659aff20e72b99.json",
+					"name" : "the_stb",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "GSL::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-GSL-Release-b1e0a2b77658692e3ff0.json",
+					"name" : "GSL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-Release-d6b34f75f2d410bc8e69.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GL::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GL-Release-34ab03a19a871c5d0e91.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GLU-Release-7135998fddd68714354f.json",
+					"name" : "OpenGL::GLU",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dependencies-Release-23a58f27778f9a4e1102.json",
+					"name" : "dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "project_options::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-project_options-Release-92083f70fad1c2249e86.json",
+					"name" : "project_options",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_glew::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_glew-Release-0e2df01c3446c5e3f3fe.json",
+					"name" : "the_glew",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_gsl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_gsl-Release-b91fa7d63bf4b96102fb.json",
+					"name" : "the_gsl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_opengl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_opengl-Release-98cb26e0530f9432c72c.json",
+					"name" : "the_opengl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_sdl2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_sdl2-Release-729f2808dea972155185.json",
+					"name" : "the_sdl2",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"jsonFile" : "directory-.-Release-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "_deps/gsl-build",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-_deps.gsl-build-Release-187abf88f7b996c96050.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "_deps/gsl-build/include",
+					"jsonFile" : "directory-_deps.gsl-build.include-Release-65bb4891d4b5c451e5cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src/include"
+				},
+				{
+					"build" : "source",
+					"jsonFile" : "directory-source-Release-12409abf1566b5c5a8d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "source",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "Release",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						3
+					],
+					"name" : "cs200_HW1",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2
+					],
+					"name" : "GSL",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-Release-371e156d711fbd2cb60e.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-ALL_BUILD-Release-3b6328dd26e92405799a.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-Release-d8916891be41813b1970.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "copy_sdl2_dll::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-copy_sdl2_dll-Release-68537b1012debe2b5609.json",
+					"name" : "copy_sdl2_dll",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "cs200_fun::@411ffd8adc737496fe19",
+					"jsonFile" : "target-cs200_fun-Release-ed5c071d4637a34c5bb2.json",
+					"name" : "cs200_fun",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_imgui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_imgui-Release-c9e69fec90d1a414872f.json",
+					"name" : "the_imgui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_stb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_stb-Release-a02f0ebcdbd3873bf058.json",
+					"name" : "the_stb",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "GSL::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-GSL-MinSizeRel-b1e0a2b77658692e3ff0.json",
+					"name" : "GSL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-MinSizeRel-d6b34f75f2d410bc8e69.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GL::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GL-MinSizeRel-34ab03a19a871c5d0e91.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GLU-MinSizeRel-7135998fddd68714354f.json",
+					"name" : "OpenGL::GLU",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dependencies-MinSizeRel-23a58f27778f9a4e1102.json",
+					"name" : "dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "project_options::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-project_options-MinSizeRel-92083f70fad1c2249e86.json",
+					"name" : "project_options",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_glew::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_glew-MinSizeRel-0e2df01c3446c5e3f3fe.json",
+					"name" : "the_glew",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_gsl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_gsl-MinSizeRel-b91fa7d63bf4b96102fb.json",
+					"name" : "the_gsl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_opengl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_opengl-MinSizeRel-98cb26e0530f9432c72c.json",
+					"name" : "the_opengl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_sdl2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_sdl2-MinSizeRel-729f2808dea972155185.json",
+					"name" : "the_sdl2",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"jsonFile" : "directory-.-MinSizeRel-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "_deps/gsl-build",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-_deps.gsl-build-MinSizeRel-187abf88f7b996c96050.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "_deps/gsl-build/include",
+					"jsonFile" : "directory-_deps.gsl-build.include-MinSizeRel-65bb4891d4b5c451e5cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src/include"
+				},
+				{
+					"build" : "source",
+					"jsonFile" : "directory-source-MinSizeRel-12409abf1566b5c5a8d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "source",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "MinSizeRel",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						3
+					],
+					"name" : "cs200_HW1",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2
+					],
+					"name" : "GSL",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-371e156d711fbd2cb60e.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-ALL_BUILD-MinSizeRel-3b6328dd26e92405799a.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-MinSizeRel-d8916891be41813b1970.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "copy_sdl2_dll::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-copy_sdl2_dll-MinSizeRel-68537b1012debe2b5609.json",
+					"name" : "copy_sdl2_dll",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "cs200_fun::@411ffd8adc737496fe19",
+					"jsonFile" : "target-cs200_fun-MinSizeRel-d25c24d392dc5272a4bb.json",
+					"name" : "cs200_fun",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_imgui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_imgui-MinSizeRel-257ddc3343fd5bf18c22.json",
+					"name" : "the_imgui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_stb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_stb-MinSizeRel-850d0d8697998fc41a35.json",
+					"name" : "the_stb",
+					"projectIndex" : 0
+				}
+			]
+		},
+		{
+			"abstractTargets" : 
+			[
+				{
+					"directoryIndex" : 1,
+					"id" : "GSL::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-GSL-RelWithDebInfo-b1e0a2b77658692e3ff0.json",
+					"name" : "GSL",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Git::Git::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Git__Git-RelWithDebInfo-d6b34f75f2d410bc8e69.json",
+					"name" : "Git::Git",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GL::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GL-RelWithDebInfo-34ab03a19a871c5d0e91.json",
+					"name" : "OpenGL::GL",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OpenGL::GLU::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OpenGL__GLU-RelWithDebInfo-7135998fddd68714354f.json",
+					"name" : "OpenGL::GLU",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "dependencies::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-dependencies-RelWithDebInfo-23a58f27778f9a4e1102.json",
+					"name" : "dependencies",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "project_options::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-project_options-RelWithDebInfo-92083f70fad1c2249e86.json",
+					"name" : "project_options",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_glew::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_glew-RelWithDebInfo-0e2df01c3446c5e3f3fe.json",
+					"name" : "the_glew",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_gsl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_gsl-RelWithDebInfo-b91fa7d63bf4b96102fb.json",
+					"name" : "the_gsl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_opengl::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_opengl-RelWithDebInfo-98cb26e0530f9432c72c.json",
+					"name" : "the_opengl",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_sdl2::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_sdl2-RelWithDebInfo-729f2808dea972155185.json",
+					"name" : "the_sdl2",
+					"projectIndex" : 0
+				}
+			],
+			"directories" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1,
+						3
+					],
+					"jsonFile" : "directory-.-RelWithDebInfo-f6f22219c74102c3da70.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"build" : "_deps/gsl-build",
+					"childIndexes" : 
+					[
+						2
+					],
+					"jsonFile" : "directory-_deps.gsl-build-RelWithDebInfo-187abf88f7b996c96050.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src",
+					"targetIndexes" : 
+					[
+						1
+					]
+				},
+				{
+					"build" : "_deps/gsl-build/include",
+					"jsonFile" : "directory-_deps.gsl-build.include-RelWithDebInfo-65bb4891d4b5c451e5cf.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.14"
+					},
+					"parentIndex" : 1,
+					"projectIndex" : 1,
+					"source" : "build/windows-debug/_deps/gsl-src/include"
+				},
+				{
+					"build" : "source",
+					"jsonFile" : "directory-source-RelWithDebInfo-12409abf1566b5c5a8d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.21"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "source",
+					"targetIndexes" : 
+					[
+						4
+					]
+				}
+			],
+			"name" : "RelWithDebInfo",
+			"projects" : 
+			[
+				{
+					"abstractTargetIndexes" : 
+					[
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8,
+						9
+					],
+					"childIndexes" : 
+					[
+						1
+					],
+					"directoryIndexes" : 
+					[
+						0,
+						3
+					],
+					"name" : "cs200_HW1",
+					"targetIndexes" : 
+					[
+						0,
+						2,
+						3,
+						4,
+						5,
+						6
+					]
+				},
+				{
+					"abstractTargetIndexes" : 
+					[
+						0
+					],
+					"directoryIndexes" : 
+					[
+						1,
+						2
+					],
+					"name" : "GSL",
+					"parentIndex" : 0,
+					"targetIndexes" : 
+					[
+						1
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "ALL_BUILD::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-371e156d711fbd2cb60e.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "ALL_BUILD::@9b08ff57ff15ae99803c",
+					"jsonFile" : "target-ALL_BUILD-RelWithDebInfo-3b6328dd26e92405799a.json",
+					"name" : "ALL_BUILD",
+					"projectIndex" : 1
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "ZERO_CHECK::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-ZERO_CHECK-RelWithDebInfo-d8916891be41813b1970.json",
+					"name" : "ZERO_CHECK",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "copy_sdl2_dll::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-copy_sdl2_dll-RelWithDebInfo-68537b1012debe2b5609.json",
+					"name" : "copy_sdl2_dll",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 3,
+					"id" : "cs200_fun::@411ffd8adc737496fe19",
+					"jsonFile" : "target-cs200_fun-RelWithDebInfo-cac96c68312045a2723c.json",
+					"name" : "cs200_fun",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_imgui::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_imgui-RelWithDebInfo-8295130efcc6319aeb48.json",
+					"name" : "the_imgui",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "the_stb::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-the_stb-RelWithDebInfo-59ef3ac52b06f0975546.json",
+					"name" : "the_stb",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug",
+		"source" : "C:/Users/king 2024/Desktop/HW3/HW3"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 9
+	}
+}

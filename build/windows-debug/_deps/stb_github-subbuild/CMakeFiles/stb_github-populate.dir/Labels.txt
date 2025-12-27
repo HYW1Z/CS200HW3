@@ -1,0 +1,14 @@
+# Target labels
+ stb_github-populate
+# Source files and their labels
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/stb_github-populate
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/4c77d2c88c34d55ca21264d43bb2426f/stb_github-populate.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/f1dcf5c0ecb750315d9135731018a782/stb_github-populate-complete.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-build.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-configure.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-download.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-install.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-mkdir.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-patch.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-test.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/d7533b3fa03ee84e3c8c322aa3f8c7a7/stb_github-populate-update.rule

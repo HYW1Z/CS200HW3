@@ -1,0 +1,152 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/tmp/glew-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/download-glew-populate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/verify-glew-populate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/extract-glew-populate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-UPDATE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-update"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-CONFIGURE.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-BUILD.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-INSTALL.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\26759A9779B210F7082401D5F837EF9B\GLEW-POPULATE-TEST.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\glew-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\F6ACE6A9BC1F307794187D844FAADDFD\GLEW-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/Debug/glew-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate-prefix/src/glew-populate-stamp/Debug/glew-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\8E9FCC11CE405058391F873D27670340\GLEW-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

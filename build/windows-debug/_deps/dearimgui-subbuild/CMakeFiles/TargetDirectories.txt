@@ -1,0 +1,3 @@
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/dearimgui-populate.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ALL_BUILD.dir
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/CMakeFiles/ZERO_CHECK.dir

@@ -1,0 +1,51 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imgui.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imgui_draw.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imgui_tables.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imgui_widgets.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends\imgui_impl_opengl3.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends\imgui_impl_sdl2.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imgui.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imconfig.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\imgui_internal.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends\imgui_impl_opengl3.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\dearimgui-src\backends\imgui_impl_sdl2.h">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{13D00FFE-A2F8-38BB-A2DC-9FA2FAAD01A8}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4933D729-7028-363F-A05A-F3E949C03A14}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

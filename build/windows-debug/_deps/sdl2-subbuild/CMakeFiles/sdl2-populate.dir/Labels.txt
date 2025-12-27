@@ -1,0 +1,14 @@
+# Target labels
+ sdl2-populate
+# Source files and their labels
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/sdl2-populate
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/a2c0677663e9753d837fe4a8ad417b1a/sdl2-populate.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/6bbe38937d4aa3129fe34401ff1863fa/sdl2-populate-complete.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-build.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-configure.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-download.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-install.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-mkdir.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-patch.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-test.rule
+C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/sdl2-subbuild/CMakeFiles/7c224ca0e742d8bcbbd1efef37f6680b/sdl2-populate-update.rule

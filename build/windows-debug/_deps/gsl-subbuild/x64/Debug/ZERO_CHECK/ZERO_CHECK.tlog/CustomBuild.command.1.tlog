@@ -1,0 +1,10 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GSL-SUBBUILD\CMAKEFILES\4172F17FA080F3B9D792AD9B8D569938\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/gsl-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

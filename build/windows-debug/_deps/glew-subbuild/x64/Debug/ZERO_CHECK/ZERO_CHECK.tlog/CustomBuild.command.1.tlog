@@ -1,0 +1,10 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\GLEW-SUBBUILD\CMAKEFILES\8E9FCC11CE405058391F873D27670340\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/glew-subbuild/glew-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

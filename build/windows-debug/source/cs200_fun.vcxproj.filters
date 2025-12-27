@@ -1,0 +1,171 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\ImGuiHelper.cpp">
+      <Filter>CS200</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\Renderer2DUtils.cpp">
+      <Filter>CS200</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\RenderingAPI.cpp">
+      <Filter>CS200</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoBufferTypes.cpp">
+      <Filter>Demo</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoMyModel.cpp">
+      <Filter>Demo</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Engine.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\GameStateManager.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Input.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Logger.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Matrix.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Path.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Random.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Vec2.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Window.cpp">
+      <Filter>Engine</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Buffer.cpp">
+      <Filter>OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GL.cpp">
+      <Filter>OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Shader.cpp">
+      <Filter>OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\VertexArray.cpp">
+      <Filter>OpenGL</Filter>
+    </ClCompile>
+    <ClCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\source\main.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\ImGuiHelper.hpp">
+      <Filter>CS200</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\NDC.hpp">
+      <Filter>CS200</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\Renderer2DUtils.hpp">
+      <Filter>CS200</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\RenderingAPI.hpp">
+      <Filter>CS200</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CS200\RGBA.hpp">
+      <Filter>CS200</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoBufferTypes.hpp">
+      <Filter>Demo</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Demo\DemoMyModel.hpp">
+      <Filter>Demo</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Engine.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Error.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\FPS.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\GameState.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\GameStateManager.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Input.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Logger.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Matrix.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Path.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Random.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Timer.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Vec2.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\Engine\Window.hpp">
+      <Filter>Engine</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Buffer.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Environment.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GL.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GLConstants.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\GLTypes.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Handle.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\Shader.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+    <ClInclude Include="C:\Users\king 2024\Desktop\HW3\HW3\source\OpenGL\VertexArray.hpp">
+      <Filter>OpenGL</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <CustomBuild Include="C:\Users\king 2024\Desktop\HW3\HW3\source\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\source\app.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CS200">
+      <UniqueIdentifier>{1F002B84-93E1-394E-A91D-1945D9E59EF3}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Demo">
+      <UniqueIdentifier>{AD8B33D4-47DF-3197-8F88-94B4FA0E6893}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Engine">
+      <UniqueIdentifier>{8528705D-7776-3AEF-9AC3-0922DFFBF1CE}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="OpenGL">
+      <UniqueIdentifier>{2F653C0A-122D-3FC8-906D-CDE8E8E5C6EA}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{4933D729-7028-363F-A05A-F3E949C03A14}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

@@ -1,0 +1,46 @@
+{
+	"sources" : 
+	[
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/gsl-populate"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/4172f17fa080f3b9d792ad9b8d569938/gsl-populate.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/2d9be6342d894160efd6392e86a89c4e/gsl-populate-complete.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-build.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-configure.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-download.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-install.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-mkdir.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-patch.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-test.rule"
+		},
+		{
+			"file" : "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/gsl-subbuild/CMakeFiles/1c5fe920d7d7acac1a436a8207881379/gsl-populate-update.rule"
+		}
+	],
+	"target" : 
+	{
+		"labels" : 
+		[
+			"gsl-populate"
+		],
+		"name" : "gsl-populate"
+	}
+}

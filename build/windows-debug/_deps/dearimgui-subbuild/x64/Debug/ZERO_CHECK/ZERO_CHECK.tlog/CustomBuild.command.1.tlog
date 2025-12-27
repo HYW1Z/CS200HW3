@@ -1,0 +1,10 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\DEARIMGUI-SUBBUILD\CMAKEFILES\2EAA3BC799F03615584595AAD332820C\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/dearimgui-subbuild/dearimgui-populate.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

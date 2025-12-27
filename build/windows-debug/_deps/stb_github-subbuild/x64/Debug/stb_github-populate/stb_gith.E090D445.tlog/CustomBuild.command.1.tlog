@@ -1,0 +1,150 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-MKDIR.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -Dcfgdir=/Debug -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/tmp/stb_github-populate-mkdirs.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-mkdir"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-DOWNLOAD.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/tmp/stb_github-populate-gitclone.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-download"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-UPDATE.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-src"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -Dcan_fetch=YES -DCMAKE_MESSAGE_LOG_LEVEL=VERBOSE -P "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/tmp/stb_github-populate-gitupdate.cmake"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-PATCH.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-patch"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-CONFIGURE.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-configure"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-BUILD.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-build"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-INSTALL.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-install"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\D7533B3FA03EE84E3C8C322AA3F8C7A7\STB_GITHUB-POPULATE-TEST.RULE
+setlocal
+cd "C:\Users\king 2024\Desktop\HW3\HW3\build\windows-debug\_deps\stb_github-build"
+if %errorlevel% neq 0 goto :cmEnd
+C:
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E echo_append
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-test"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\F1DCF5C0ECB750315D9135731018A782\STB_GITHUB-POPULATE-COMPLETE.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" -E make_directory "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/Debug"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/Debug/stb_github-populate-complete"
+if %errorlevel% neq 0 goto :cmEnd
+"C:\Program Files\CMake\bin\cmake.exe" -E touch "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/stb_github-populate-prefix/src/stb_github-populate-stamp/Debug/stb_github-populate-done"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKEFILES\4C77D2C88C34D55CA21264D43BB2426F\STB_GITHUB-POPULATE.RULE
+setlocal
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\_DEPS\STB_GITHUB-SUBBUILD\CMAKELISTS.TXT
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild" --check-stamp-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/_deps/stb_github-subbuild/CMakeFiles/generate.stamp"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd

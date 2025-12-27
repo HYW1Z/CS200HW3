@@ -1,0 +1,10 @@
+^C:\USERS\KING 2024\DESKTOP\HW3\HW3\BUILD\WINDOWS-DEBUG\CMAKEFILES\05063B9A20605B3033B3F88FF7923743\GENERATE.STAMP.RULE
+setlocal
+"C:\Program Files\CMake\bin\cmake.exe" "-SC:/Users/king 2024/Desktop/HW3/HW3" "-BC:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug" --check-stamp-list CMakeFiles/generate.stamp.list --vs-solution-file "C:/Users/king 2024/Desktop/HW3/HW3/build/windows-debug/cs200_HW1.sln"
+if %errorlevel% neq 0 goto :cmEnd
+:cmEnd
+endlocal & call :cmErrorLevel %errorlevel% & goto :cmDone
+:cmErrorLevel
+exit /b %1
+:cmDone
+if %errorlevel% neq 0 goto :VCEnd
